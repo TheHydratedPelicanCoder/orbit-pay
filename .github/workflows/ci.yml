@@ -26,6 +26,8 @@ jobs:
         run: npm run build
       - name: Run protocol, server and web tests
         run: npm test
+      - name: Check web settings drift
+        run: npm -w web run check:settings
 
   soroban-contract-test:
     name: soroban-contract-test
